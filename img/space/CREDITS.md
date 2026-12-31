@@ -1,0 +1,16 @@
+# Space image credits
+
+All images were downloaded from Wikimedia Commons, then resized to 720x720, centered on black and re-saved as JPEG. The Moon source had a small text caption in one corner, which was removed. Saturn's small moons outside the rings were removed. License statements were checked on the Commons file pages on 2026-12-27.
+
+| File | What it shows | Mission / instrument | Credit line | Source page | License statement verified |
+|---|---|---|---|---|---|
+| sun.jpg | The Sun, 19 Aug 2010, extreme ultraviolet at 304 angstroms (false color) | Solar Dynamics Observatory, AIA | NASA/SDO (AIA) | https://commons.wikimedia.org/wiki/File:The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg | Public domain (PD-USGov-NASA) |
+| mercury.jpg | Mercury, "true" color (PIA11364 crop) | MESSENGER, Wide Angle Camera | NASA/Johns Hopkins University Applied Physics Laboratory/Arizona State University/Carnegie Institution of Washington | https://commons.wikimedia.org/wiki/File:Mercury_in_true_color.jpg | Public domain (PD-USGov-NASA) |
+| venus.jpg | Venus cloud tops (PIA23791). The source caption calls it a false color composite from orange and ultraviolet filters | Mariner 10, 1974 (reprocessed 2020) | NASA/JPL-Caltech | https://commons.wikimedia.org/wiki/File:PIA23791-Venus-NewlyProcessedView-20200608.jpg (NASA record: https://photojournal.jpl.nasa.gov/catalog/PIA23791) | Page shows the JPL image use policy template ("may be used for any purpose without prior permission, subject to the special cases noted") and lists copyright status as public domain, work of the US federal government |
+| earth.jpg | Earth, "The Blue Marble", 7 Dec 1972 (AS17-148-22727) | Apollo 17, handheld Hasselblad | NASA / Apollo 17 crew | https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg | Public domain (PD-USGov-NASA) |
+| mars.jpg | Mars, Schiaparelli hemisphere mosaic (enhanced color) | Viking Orbiter, 1980 | NASA/USGS | https://commons.wikimedia.org/wiki/File:Schiaparelli_Hemisphere_Enhanced.jpg | Public domain (PD-USGov-USGS) |
+| jupiter.jpg | Jupiter, true color globe made from 4 images (PIA02873); the dark dot is Europa's shadow | Cassini, 2000 | NASA/JPL/University of Arizona | https://commons.wikimedia.org/wiki/File:Jupiter_by_Cassini-Huygens.jpg | Public domain (PD-USGov-NASA) |
+| saturn.jpg | Saturn and rings, natural color (PIA11141) | Cassini, 2008 | NASA/JPL/Space Science Institute | https://commons.wikimedia.org/wiki/File:Saturn_during_Equinox.jpg | Public domain (PD-USGov-NASA) |
+| uranus.jpg | Uranus, 1986 (PIA18182) | Voyager 2 | NASA/JPL-Caltech | https://commons.wikimedia.org/wiki/File:Uranus2.jpg | Public domain (PD-USGov-NASA) |
+| neptune.jpg | Neptune with the Great Dark Spot, 1989, enhanced color (PIA01492) | Voyager 2, narrow angle camera | NASA/JPL | https://commons.wikimedia.org/wiki/File:Neptune_Full.jpg | Public domain (PD-USGov-NASA) |
+| moon.jpg | Moon near side mosaic (grayscale), Dec 2010 | Lunar Reconnaissance Orbiter, Wide Angle Camera | NASA/GSFC/Arizona State University | https://commons.wikimedia.org/wiki/File:Moon_nearside_LRO.jpg | Public domain ("solely created by NASA") |
